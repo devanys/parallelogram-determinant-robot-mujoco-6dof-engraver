@@ -6,6 +6,12 @@
 
 ---
 
+
+
+
+https://github.com/user-attachments/assets/dbb065d8-59f9-4d91-9b2e-60b8447148c1
+
+
 ## 1. Matrix as a Parallelogram
 
 A $`2\times 2`$ matrix is read column-wise as two vectors:
